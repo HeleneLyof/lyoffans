@@ -34,4 +34,4 @@ Elle favorise sur son territoire, dans le respect des propriétés et des récol
 ### Les lyoffans roses 
 L'association organise des événements culturels au sein d'un cadre privé et convivial exclusivement réservé à ses membres, prioritairement les habitants de Lyoffans et environ. Pour être membre, il suffit de pénétrer sur le terrain un jour de manifestation ! 
 
-**Retrouver toutes les autres manifestations festives ou commémoratives sur ! [le site internet du village](https://www.facebook.com/profile.php?id=100061781724833)** 
+**Retrouver toutes les autres manifestations festives ou commémoratives sur  [le site Facebook du village](https://www.facebook.com/profile.php?id=100061781724833)** 
