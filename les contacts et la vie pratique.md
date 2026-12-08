@@ -1,6 +1,6 @@
 ---
 title: "Les contacts et la vie pratique"
-order: 5
+order: 3
 in_menu: true
 ---
 ### Mairie de Lyoffans
